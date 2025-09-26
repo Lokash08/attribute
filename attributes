@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INDIAN TIMES NOW - HOME</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background: #444;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 20px;
+    }
+      .news-card {
+    border: 2px solid #1a237e;           /* Thicker, colored outline */
+    margin: 20px 0;
+    padding: 15px;
+    border-radius: 12px;                  /* More rounded corners */
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08); /* Soft shadow for depth */
+    background: #fff;                     /* White background for contrast */
+    transition: box-shadow 0.3s;
+  }
+  .news-card:hover {
+    box-shadow: 0 8px 24px rgba(26,35,126,0.15);
+  }
+    .news-card img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+<header>
+        <body style="background-color: rgb(176, 246, 246)"></body>
+  <div style="display: flex; align-items: center; justify-content: center; gap: 20px;">
+    <img src="IMAGES/newspaper.jpeg" alt="Site Logo" style="height:60px;">
+    <div>
+      <h1 style="margin: 0;">INDIAN TIMES NOW</h1>
+      <p style="margin: 0;">Your source for the latest headlines</p>
+    </div>
+  </div>
+</header>
+  <!-- Navigation -->
+  <nav>
+    <a href="#home" title="">Home</a>
+    <a href="Test1.html" title="Political News">Politics</a>
+    <a href="index.html" title="Sports News">Sports</a>
+    <a href="semanticpro.html" title="Technology Updates">Technology</a>
+    <a href="About.html" target="_blank">About Us</a>
+  </nav>
+
+  <!-- News Sections -->
+  <section id="home">
+    <h2>Top Stories</h2>
+    <div class="news-card">
+      <img src="IMAGES/stocks.jpeg" alt="Breaking news image" width="500" height="250">
+      <h3>Breaking News: Market Hits Record High</h3>
+      <p>The stock market reached an all-time high today, with major indices reporting record growth...</p>
+      <a href="https://www.thehindu.com/" target="_blank">Read More</a>
+    </div>
+  </section>
+
+  <section id="politics">
+    <h2>Politics</h2>
+    <div class="news-card">
+      <img src="IMAGES/POLITICS.jpeg" alt="Political event image"width="500" height="250">
+      <h3>Election 2025: Key Highlights</h3>
+      <p>With the upcoming elections, parties have started releasing their manifestos and campaign strategies...</p>
+      <a href="https://www.thehindu.com/">Read More</a>
+    </div>
+  </section>
+
+  <section id="sports">
+    <h2>Sports</h2>
+    <div class="news-card">
+      <img src="IMAGES/india asia cup.jpeg" alt="Sports image"width="500" height="250">
+      <h3>India Wins T20 World Cup</h3>
+      <p>In a thrilling final, India clinched the T20 World Cup with a stunning victory against Australia...</p>
+      <a href="https://www.thehindu.com/" download>Download Full Report</a>
+    </div>
+  </section>
+
+  <section id="tech">
+    <h2>Technology</h2>
+    <div class="news-card">
+      <img src="IMAGES/flight.jpeg" alt="Tech image"width="500" height="250">
+      <h3>AI Revolution: Changing the Future</h3>
+      <p>Artificial Intelligence continues to shape industries worldwide, with new advancements being announced daily...</p>
+      <a href="mailto:editor@dailynews.com">Contact Editor</a>
+    </div>
+  </section>
+<div style="max-width: 400px; margin: 30px auto; border: 2px solid #1a237e; border-radius: 10px; background: #f5f7fa; box-shadow: 0 2px 8px rgba(26,35,126,0.08); padding: 20px;">
+  <h2 style="text-align:center;">Office Address</h2>
+  <address style="font-style: normal;">
+    INDIAN TIMES NOW<br>
+    Visit us at: indiantimes.com<br>
+    shivaji nagar, Mumbai, Maharashtra - 400001<br>
+    <a href="tel:+911234567890">+91 12345 67890</a><br>
+  </address>
+</div>
+  <footer>
+    <p>&copy; 2025 INDIAN TIMES NOW | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
